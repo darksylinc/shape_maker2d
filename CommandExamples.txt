@@ -1,0 +1,42 @@
+target/release/shape_maker2d sphere   --size 256 --radius 80 --falloff 2 --glow 0.35 --glow-radius 24   --asym 0.35 --asym-angle 315 -o out/sphere.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 26 --taper 0.75 --angle -30   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d ring   --size 256 --radius 82 --thickness 14 --falloff 2.5   --glow 0.3 --glow-radius 20 -o out/ring.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 26 --taper 0.75 --angle 0   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 26 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 50 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 150 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule   --size 256 --length 180 --thickness 80 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.4 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 18 --hot-ends 0.1 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.3 --glow-radius 8 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.7 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.03 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.75 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.0 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 1.75 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 1. --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 3 --hot-ends 0.8 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --falloff 10 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --falloff 2 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --softness 20 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --softness 10 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --softness 5 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --softness 0 -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 5  -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 0  -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 100  -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 1000  -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 10 --edge-fade-falloff 5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 10 --edge-fade-falloff 0.5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 100 --edge-fade-falloff 5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 200 --edge-fade-falloff 5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 1 --edge-fade-falloff 5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 200 --edge-fade-falloff 2   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 200 --edge-fade-falloff 20   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 200 --edge-fade-falloff 0.2   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade 200 --edge-fade-falloff 0.5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade-min-radius 64 --edge-fade-falloff 0.5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade-min-radius 128 --edge-fade-falloff 0.5   -o out/capsule.png
+target/release/shape_maker2d capsule --size 256 --length 150 --thickness 80 --taper 0.8 --angle 90   --glow 0.1 --glow-radius 18 --hot-ends 0.8 --edge-fade-min-radius 96 --edge-fade-falloff 0.5   -o out/capsule.png
